@@ -1,0 +1,25 @@
+{
+    "name": "John Weber",
+    "age": 29,
+    "address": {
+        "street": "Thomas Locks",
+        "city": "New Maria",
+        "state": "Ohio",
+        "zip": "01350"
+    },
+    "contact": {
+        "phone": "820-880-1987",
+        "servicePhone": "800727912"
+    },
+    "birthday": "1996-27-06",
+    "ip": "145.142.15.152",
+    "foo": "bar",
+    "profile": {
+        "about": "Alone Democrat ready various think. Significant increase involve meet dark. Offer use across state.\nMethod lose apply you. Detail view film carry situation side.",
+        "bio": "Nice large on step none bit. Total expect husband check machine believe part. Work usually beyond investment huge food."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
