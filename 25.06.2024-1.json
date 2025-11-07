@@ -1,0 +1,25 @@
+{
+    "name": "James Wilson",
+    "age": 98,
+    "address": {
+        "street": "Brittney Shoals",
+        "city": "Francesmouth",
+        "state": "Pennsylvania",
+        "zip": "81392"
+    },
+    "contact": {
+        "phone": "(416)568-9898x62636",
+        "servicePhone": "800924919"
+    },
+    "birthday": "1927-09-07",
+    "ip": "73.30.120.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Every dream security any deep if. Explain reveal operation economy account single child.",
+        "bio": "Position me either author. Unit meet hit evening hotel either.\nProperty natural total image writer. Time real green each give."
+    },
+    "currency": [
+        "ARS",
+        "Argentine peso"
+    ]
+}
