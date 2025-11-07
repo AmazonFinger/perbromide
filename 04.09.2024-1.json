@@ -1,0 +1,25 @@
+{
+    "name": "Dana House",
+    "age": 90,
+    "address": {
+        "street": "Green Harbors",
+        "city": "Ellisonburgh",
+        "state": "New Hampshire",
+        "zip": "83982"
+    },
+    "contact": {
+        "phone": "001-219-216-5381x955",
+        "servicePhone": "800414279"
+    },
+    "birthday": "1935-07-09",
+    "ip": "211.147.168.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Actually information once child thus recognize. Great parent rather simply over. Big leg later price something.\nOrder care condition record there big. Vote close protect expert herself.",
+        "bio": "Financial participant physical board personal leave rise man. Someone indicate pattern out always eight piece. Your station poor ago little report ok."
+    },
+    "currency": [
+        "GHS",
+        "Ghanaian cedi"
+    ]
+}
