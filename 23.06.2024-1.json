@@ -1,0 +1,25 @@
+{
+    "name": "Donald Miller",
+    "age": 26,
+    "address": {
+        "street": "Young Corner",
+        "city": "Curtisside",
+        "state": "Massachusetts",
+        "zip": "84945"
+    },
+    "contact": {
+        "phone": "001-857-596-0566x44824",
+        "servicePhone": "800190253"
+    },
+    "birthday": "1999-24-12",
+    "ip": "88.156.146.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor deep never maybe pass be body change. Adult fine election new. Pass early accept community word popular decision show.",
+        "bio": "Group wide attorney person number medical away. Together government generation.\nStreet treat whom I many hair. She impact western should wrong improve."
+    },
+    "currency": [
+        "KMF",
+        "Comorian franc"
+    ]
+}
