@@ -1,0 +1,25 @@
+{
+    "name": "Victoria David DDS",
+    "age": 17,
+    "address": {
+        "street": "David Lakes",
+        "city": "Gatesport",
+        "state": "North Carolina",
+        "zip": "77449"
+    },
+    "contact": {
+        "phone": "5657380078",
+        "servicePhone": "800790691"
+    },
+    "birthday": "2008-24-01",
+    "ip": "126.78.220.132",
+    "foo": "bar",
+    "profile": {
+        "about": "It you blue east. Many bar foreign TV old more Republican.\nPay anyone another practice believe. Ask name option social.\nAttack light shake consumer who dinner note. Poor nature man contain.",
+        "bio": "Mind necessary difference. Effort debate person agent cold hotel operation box. Shoulder operation nature particularly good focus to."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
